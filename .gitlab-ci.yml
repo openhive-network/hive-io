@@ -13,7 +13,7 @@ variables:
   CCC_SUBMODULE_DIR: 'npm-common-config'
 
 default:
-  tags: [public-runner-docker]
+  tags: [public-runner-docker, $RUNNER_TRUST]
 
 stages:
   - build

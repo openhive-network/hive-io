@@ -7,11 +7,11 @@ settings:
 catalogs:
   hiveio-toolset:
     '@hiveio/wax':
-      specifier: 1.28.8-stable.261028191145
-      version: 1.28.8-stable.261028191145
+      specifier: 2.1.0
+      version: 2.1.0
     '@hiveio/wax-signers-keychain':
-      specifier: 1.28.8-stable.261028191145
-      version: 1.28.8-stable.261028191145
+      specifier: 2.1.0
+      version: 2.1.0
   react-toolset:
     '@types/react':
       specifier: 19.3.0
@@ -44,7 +44,7 @@ catalogs:
       version: 6.0.3
 
 overrides:
-  '@hiveio/beekeeper': 1.28.9-rc0-stable.261107004332
+  '@hiveio/beekeeper': 1.28.10
 
 importers:
 
@@ -219,13 +219,13 @@ importers:
         version: 1.3.2
       '@hiveio/wax':
         specifier: catalog:hiveio-toolset
-        version: 1.28.8-stable.261028191145
+        version: 2.1.0
       '@hiveio/wax-api-jsonrpc':
         specifier: ^1.28.4
         version: 1.28.4
       '@hiveio/wax-signers-keychain':
         specifier: catalog:hiveio-toolset
-        version: 1.28.8-stable.261028191145
+        version: 2.1.0
       '@noble/hashes':
         specifier: ^1.3.3
         version: 1.8.0
@@ -872,11 +872,11 @@ packages:
   '@hiveio/wax-api-jsonrpc@1.28.4':
     resolution: {integrity: sha1-FU095wjBfkCpgI2w9qnT0J0hJSU=, tarball: https://gitlab.syncad.com/api/v4/projects/198/packages/npm/@hiveio/wax-api-jsonrpc/-/@hiveio/wax-api-jsonrpc-1.28.4.tgz}
 
-  '@hiveio/wax-signers-keychain@1.28.8-stable.261028191145':
-    resolution: {integrity: sha1-jaoQl2SoQPjCPTp5SRazO8BfZRY=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax-signers-keychain/-/@hiveio/wax-signers-keychain-1.28.8-stable.261028191145.tgz}
+  '@hiveio/wax-signers-keychain@2.1.0':
+    resolution: {integrity: sha1-5rNRMsfel0TdJieopiSF5r59dHQ=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax-signers-keychain/-/@hiveio/wax-signers-keychain-2.1.0.tgz}
 
-  '@hiveio/wax@1.28.8-stable.261028191145':
-    resolution: {integrity: sha1-FT9OHciWwgkExNyutr7xtQRs9Oo=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax/-/@hiveio/wax-1.28.8-stable.261028191145.tgz}
+  '@hiveio/wax@2.1.0':
+    resolution: {integrity: sha1-FMxSpiqfWC0NhIIDzoloYXQJx9s=, tarball: https://gitlab.syncad.com/api/v4/projects/419/packages/npm/@hiveio/wax/-/@hiveio/wax-2.1.0.tgz}
     engines: {node: '>=24'}
 
   '@humanfs/core@0.19.1':
@@ -5229,11 +5229,11 @@ snapshots:
 
   '@hiveio/wax-api-jsonrpc@1.28.4': {}
 
-  '@hiveio/wax-signers-keychain@1.28.8-stable.261028191145':
+  '@hiveio/wax-signers-keychain@2.1.0':
     dependencies:
-      '@hiveio/wax': 1.28.8-stable.261028191145
+      '@hiveio/wax': 2.1.0
 
-  '@hiveio/wax@1.28.8-stable.261028191145':
+  '@hiveio/wax@2.1.0':
     dependencies:
       events: 3.3.0
 

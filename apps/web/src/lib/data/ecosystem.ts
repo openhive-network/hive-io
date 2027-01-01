@@ -702,6 +702,16 @@ export const ECOSYSTEM: IEcoItem[] = [
     types: [EcoType.tools],
     featured: false,
   },
+  {
+    id: 'xplpic',
+    name: 'XPLpic',
+    description:
+      "A map of the world built from travelers' photos. Explore places through pictures taken by the people who were there, and add your own.",
+    image: 'xplpic.svg',
+    website: 'https://xplpic.com/',
+    types: [EcoType.social],
+    featured: false,
+  },
   ...BLOCKEXPLORERS,
 ]
 
